@@ -14,4 +14,5 @@ Lab 2: Canteen Food Waste
 
 Lab 3: Python Data Drills
 - Notebook: Lab3_Valencia.ipynb
+
 In this lab I practiced Python basics for data work: variables, conditions, loops, lists and dictionaries, reading and writing CSV files, and debugging code with an AI assistant.
