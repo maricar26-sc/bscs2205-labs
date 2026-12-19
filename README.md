@@ -11,3 +11,7 @@ Lab 2: Canteen Food Waste
 - Finding: Sandwich had the most total leftovers (48), just ahead of Rice meal (45). Friday had 128 leftovers vs 42 on Monday.
 - Limits: Only two days of one week, so the weekly pattern is unknown.
 - AI use: Claude, to explain the steps and help draft the text cells and answers. I ran and checked the code myself.
+
+Lab 3: Python Data Drills
+- Notebook: Lab3_Valencia.ipynb
+In this lab I practiced Python basics for data work: variables, conditions, loops, lists and dictionaries, reading and writing CSV files, and debugging code with an AI assistant.
